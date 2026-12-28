@@ -206,7 +206,7 @@ footer { background: var(--light); border-top: 1px solid var(--pale); font-size:
   .foot { flex-direction: column; align-items: flex-start; }
 }
 
-/* Motion. script.js adds .wait to blocks below the first screen, then .shown when they scroll into view. */
+/* Motion. script.js gives blocks .wait while they are off the screen, and .shown when they scroll into view. --from is 1 from below and -1 from above. */
 @media (prefers-reduced-motion: no-preference) {
   .hero-text > *, h1 span { animation: rise .8s both var(--ease); }
   .hero-text > h1 { animation: none; }
@@ -222,7 +222,7 @@ footer { background: var(--light); border-top: 1px solid var(--pale); font-size:
 
   .wait { opacity: 0; }
   .shown { animation: rise .75s var(--delay) both var(--ease); }
-  .cards .shown, form.shown, .creator.shown { animation-name: card-in; }
+  .cards .shown { animation-name: card-in; }
   .details > img.shown { animation-name: from-left; }
   .install .shown { animation-name: from-right; }
 
@@ -235,8 +235,8 @@ footer { background: var(--light); border-top: 1px solid var(--pale); font-size:
 @media (prefers-reduced-motion: no-preference) and (max-width: 560px) {
   .steps .shown::after { animation-name: draw-down; }
 }
-@keyframes rise { from { opacity: 0; transform: translateY(34px); } }
-@keyframes card-in { from { opacity: 0; transform: translateY(44px) scale(.94); } }
+@keyframes rise { from { opacity: 0; transform: translateY(calc(34px * var(--from, 1))); } }
+@keyframes card-in { from { opacity: 0; transform: translateY(calc(44px * var(--from, 1))) scale(.94); } }
 @keyframes from-left { from { opacity: 0; transform: translateX(-48px); } }
 @keyframes from-right { from { opacity: 0; transform: translateX(40px); } }
 @keyframes window-in { from { opacity: 0; transform: translateY(110px) scale(.95); } }

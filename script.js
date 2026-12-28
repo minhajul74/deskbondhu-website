@@ -130,37 +130,49 @@ form.addEventListener("submit", async (e) => {
   send.disabled = false;
 });
 
-// Mark the current section in the menu
+// Mark the current section in the menu. The section without an id belongs to Home.
 const sections = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     if (!entry.isIntersecting) continue;
     for (const link of menu.querySelectorAll('a[href^="#"]')) {
-      if (link.hash === "#" + entry.target.id) link.setAttribute("aria-current", "true");
+      if (link.hash === "#" + (entry.target.id || "home")) link.setAttribute("aria-current", "true");
       else link.removeAttribute("aria-current");
     }
   }
 }, { rootMargin: "-40% 0px -55% 0px" });
-document.querySelectorAll("main section[id]").forEach((section) => sections.observe(section));
+document.querySelectorAll("main section").forEach((section) => sections.observe(section));
 
-// Blocks below the first screen come in as they scroll into view, one after another
-const reveal = new IntersectionObserver((entries) => {
+// Blocks come in each time they scroll into view, from below or from above.
+// They are hidden again only when they are completely off the screen.
+const blocks = document.querySelectorAll(".hero-text, .shots, .intro > *, .cards > li, .steps > li, .details > img, .details dl > div, .creator, .download-grid > div, .install > li, .contact-grid > div, form");
+
+// The margins are larger than the distance the blocks move, so a moving block cannot leave the screen again.
+const enter = new IntersectionObserver((entries) => {
   const seen = new Map();
-  entries.filter((entry) => entry.isIntersecting).forEach(({ target }) => {
+  for (const { target, isIntersecting, boundingClientRect: box } of entries) {
+    if (!isIntersecting || !target.classList.contains("wait")) continue;
     const group = target.parentElement;
     const order = seen.get(group) || 0;
     seen.set(group, order + 1);
+    const fromAbove = box.top + box.height / 2 < innerHeight / 2;
+    target.style.setProperty("--from", fromAbove ? -1 : 1);
     target.style.setProperty("--delay", order * (group.matches(".steps") ? 0.35 : 0.11) + "s");
     target.classList.replace("wait", "shown");
-    reveal.unobserve(target);
-  });
-}, { rootMargin: "0px 0px -10% 0px" });
+  }
+}, { rootMargin: "-120px 0px -70px 0px" });
 
-const blocks = ".intro > *, .cards > li, .steps > li, .details > img, .details dl > div, .creator, .download-grid > div, .install > li, .contact-grid > div, form";
+const leave = new IntersectionObserver((entries) => {
+  for (const { target, isIntersecting } of entries) {
+    if (isIntersecting || target.contains(document.activeElement)) continue;
+    target.classList.remove("shown");
+    target.classList.add("wait");
+  }
+});
+
 if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  for (const block of document.querySelectorAll(blocks)) {
-    if (block.getBoundingClientRect().top < innerHeight) continue;
-    block.classList.add("wait");
-    reveal.observe(block);
+  for (const block of blocks) {
+    leave.observe(block);
+    enter.observe(block);
     // The finished animation would block the hover effect, so take it off.
     block.addEventListener("animationend", (e) => {
       if (e.target === block && !block.closest(".steps")) block.classList.remove("shown");
