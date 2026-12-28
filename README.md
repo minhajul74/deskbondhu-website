@@ -18,6 +18,7 @@ Double-click `index.html`. It opens in your browser.
 | Colours and layout | `style.css` |
 | App pictures | Replace the files in `images`, keeping the same names |
 | Browser tab icon | `favicon.ico` |
+| Picture shown when the link is shared | `images/preview.png` |
 
 While a setting is empty, the site says "coming soon" in that place.
 
@@ -34,7 +35,7 @@ This key is meant to be public, so it can stay in the code. The free plan allows
 
 1. Push these files to a public repository.
 2. Open **Settings**, then **Pages**. Under **Branch**, choose `main` and `/ (root)`, then **Save**.
-3. To use your own domain, type it under **Custom domain** on the same page and add the DNS records GitHub shows you.
+3. The address is [deskbondhu.com](https://deskbondhu.com), set in the `CNAME` file. Add the [DNS records GitHub asks for](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) where the domain was bought, then turn on **Enforce HTTPS**.
 
 ## Font
 
