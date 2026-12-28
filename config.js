@@ -6,8 +6,8 @@
 const DOWNLOAD_URL = "";
 
 // The key for the "Suggest an improvement" box, from https://web3forms.com
-// While it is empty, the box is closed and visitors are pointed to email.
-const WEB3FORMS_KEY = "";
+// If it is empty, the box is closed and visitors are pointed to email.
+const WEB3FORMS_KEY = "cf52242f-9f6c-4a2b-be90-4fc83461a101";
 
 // Your LinkedIn profile, for example "https://www.linkedin.com/in/your-name"
 const LINKEDIN_URL = "";
