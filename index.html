@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeskBondhu: free remote desktop for Windows</title>
+  <meta name="description" content="DeskBondhu is a free, ad-free app for Windows. Connect to another PC, see its screen, and help with permission.">
+  <meta name="theme-color" content="#D8E4F5">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="logo-blue" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#3B8BFF"/>
+        <stop offset="1" stop-color="#0846B4"/>
+      </linearGradient>
+    </defs>
+    <symbol id="logo" viewBox="0 0 48 42">
+      <path fill="url(#logo-blue)" d="M5,0 H43 A5,5 0 0 1 48,5 V28 A5,5 0 0 1 43,33 H5 A5,5 0 0 1 0,28 V5 A5,5 0 0 1 5,0 Z M20,33 H28 V38 H20 Z M14,38 H34 A2,2 0 0 1 34,42 H14 A2,2 0 0 1 14,38 Z"/>
+      <path fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M11,11.5 H36 M31,6.5 L36,11.5 L31,16.5 M37,21.5 H12 M17,16.5 L12,21.5 L17,26.5"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4,5 H20 A1.5,1.5 0 0 1 21.5,6.5 V17.5 A1.5,1.5 0 0 1 20,19 H4 A1.5,1.5 0 0 1 2.5,17.5 V6.5 A1.5,1.5 0 0 1 4,5 Z M3,6.5 L12,13 L21,6.5"/>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home"><svg aria-hidden="true"><use href="#logo"/></svg><span>Desk<b>Bondhu</b></span></a>
+      <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#download">Download</a>
+        <a href="#contact">Contact</a>
+        <a class="mail" data-email href="mailto:mmdminhaj74@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>mmdminhaj74@gmail.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <svg class="waves" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#BFD6FA" d="M0,34 C14,40 27,74 32,100 L0,100 Z"/>
+        <path fill="#AFCBF8" d="M100,26 C76,34 56,78 38,100 L100,100 Z"/>
+        <path fill="#9DBEF5" d="M100,56 C84,62 74,88 60,100 L100,100 Z"/>
+      </svg>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1><span>Connect easily.</span> <span>Help from anywhere.</span></h1>
+          <p class="lead">Connect to another Windows PC, see its screen, and help with permission.</p>
+          <p class="actions">
+            <a class="button" data-download href="#download">Download coming soon</a>
+            <a class="button quiet" href="#contact">Contact</a>
+          </p>
+          <p class="small">Free, with no ads. For Windows 10 and Windows 11.</p>
+        </div>
+        <div class="shots">
+          <img class="shot-main" src="images/main-window.png" width="931" height="1524" alt="The DeskBondhu window. It shows this PC's address, 123 456 789, and a box to type another PC's address with a Connect button.">
+          <img class="shot-request" src="images/request.png" width="891" height="736" alt="The question the other person sees: Someone wants to control this PC, with Accept and Reject buttons.">
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Help a friend without being there</h2>
+          <p>Ask to connect to another Windows PC. When the person there accepts, you see their screen and can use their mouse and keyboard to help. It costs nothing and shows no ads.</p>
+        </div>
+        <ul class="cards">
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24,5 L40,11 V23 C40,33 33,40 24,43 C15,40 8,33 8,23 V11 Z"/><path d="M16,24 L22,30 L33,18"/></svg>
+            <h3>Nothing starts without a yes</h3>
+            <p>The other person sees each request and chooses Accept or Reject.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30,36 H8 A3,3 0 0 1 5,33 V11 A3,3 0 0 1 8,8 H40 A3,3 0 0 1 43,11 V20"/><path d="M27,20 L43,29 L35.5,31.5 L32,39 Z"/></svg>
+            <h3>See the screen and take control</h3>
+            <p>View the other PC and use its mouse and keyboard from yours.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8,12 H40 A3,3 0 0 1 43,15 V33 A3,3 0 0 1 40,36 H8 A3,3 0 0 1 5,33 V15 A3,3 0 0 1 8,12 Z"/><path d="M12,24 H12.1 M16.5,24 H16.6 M21,24 H21.1 M27,24 H27.1 M31.5,24 H31.6 M36,24 H36.1"/></svg>
+            <h3>One 9-digit address</h3>
+            <p>Every PC has its own address, and it stays the same.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M24,13 V24 L31,29"/></svg>
+            <h3>Free, 2 hours a day</h3>
+            <p>Control other PCs for up to 2 hours each day. The app shows the time left.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="band pale">
+      <div class="wrap">
+        <div class="intro">
+          <h2>About DeskBondhu</h2>
+          <p>DeskBondhu is made to keep remote help simple. You share a number, the other person says yes, and you fix the problem together, even when the two PCs are on different networks.</p>
+        </div>
+
+        <ol class="steps">
+          <li><h3>Share the address</h3><p>Both people open DeskBondhu and sign in. The person who needs help reads out their address.</p></li>
+          <li><h3>Send a request</h3><p>The helper types that address and presses Connect.</p></li>
+          <li><h3>Wait for a yes</h3><p>The other person presses Accept. If they press Reject, nothing is shared.</p></li>
+          <li><h3>Help, then stop</h3><p>Either person can end the session at any time.</p></li>
+        </ol>
+
+        <div class="details">
+          <img src="images/create-account.png" width="931" height="1364" loading="lazy" alt="The Create Account page, with email, password and confirm password.">
+          <dl>
+            <div><dt>An account with email and password</dt><dd>Create it inside the app. Choose a password you will remember, because it cannot be reset.</dd></div>
+            <div><dt>Always clear when you are sharing</dt><dd>A red border and a Stop sharing button stay on the screen during a session. <img class="tab" src="images/sharing-tab.png" width="316" height="65" loading="lazy" alt="The red Stop sharing button"></dd></div>
+            <div><dt>Paste text with Ctrl+V</dt><dd>Copy text on your PC and paste it on the other one. Files and pictures cannot be pasted.</dd></div>
+            <div><dt>Screenshot keys work too</dt><dd>Press PrtSc and the screenshot is taken on the other PC.</dd></div>
+            <div><dt>Install apps for someone</dt><dd>This works if they turn on “Allow installs”. They still answer the Windows Yes or No question themselves.</dd></div>
+            <div><dt>A live countdown</dt><dd>You can control other PCs for up to 2 hours a day. Sharing your own screen does not use this time.</dd></div>
+          </dl>
+        </div>
+
+        <div class="creator">
+          <div class="photo" id="photo">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="46" r="21"/><path d="M18,120 C18,90 38,78 60,78 C82,78 102,90 102,120 Z"/></svg>
+            <span>Photo coming soon</span>
+          </div>
+          <div class="creator-text">
+            <h2>Md Minhajul Islam Munna</h2>
+            <p class="role">Creator of DeskBondhu · Student at East West University</p>
+            <p>Hi, I’m Munna. I study at East West University, and I made DeskBondhu so that anyone can help another person with their PC for free. If something doesn’t work, or you have an idea, please tell me.</p>
+            <ul class="social">
+              <li><a href="https://www.facebook.com/minhaj74" target="_blank" rel="noopener"><i aria-hidden="true">f</i><span>Facebook<small>minhaj74</small></span></a></li>
+              <li id="linkedin"><div><i aria-hidden="true">in</i><span>LinkedIn<small>Link coming soon</small></span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="band navy">
+      <div class="wrap download-grid">
+        <div>
+          <h2>Download DeskBondhu for Windows</h2>
+          <p class="lead">Free and ad-free, for 64-bit Windows 10 and Windows 11. You can control other PCs for up to 2 hours a day.</p>
+          <p id="download-main"><button class="button" type="button" disabled>Download coming soon</button></p>
+          <p class="small" id="download-note">The download is not open yet. Please check back soon.</p>
+          <p class="small">Need help? <a href="#contact">Contact me</a>.</p>
+        </div>
+        <ol class="install">
+          <li><b>Open the installer</b> and press Install. DeskBondhu is not signed yet, so Windows may say “Windows protected your PC”. If it does, choose More info, then Run anyway.</li>
+          <li><b>Start DeskBondhu</b> from its icon on the desktop or in the Start menu.</li>
+          <li><b>Create an account</b> or sign in. The other person needs DeskBondhu and an account too.</li>
+          <li><b>Type the other PC’s address</b>, press Connect, and wait for them to accept.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="band">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>Have a question or a complaint? Send me an email.</p>
+          <a class="mail-card" data-email href="mailto:mmdminhaj74@gmail.com">
+            <svg aria-hidden="true"><use href="#mail"/></svg>
+            <span>Write an email<small id="mail-hint">Opens your mail app</small></span>
+          </a>
+          <p class="copy-row"><span id="email">mmdminhaj74@gmail.com</span><button id="copy" class="button quiet" type="button">Copy</button></p>
+          <p id="copy-status" class="small" role="status"></p>
+        </div>
+
+        <form id="suggest" novalidate>
+          <h2>Suggest an improvement</h2>
+          <p>What should be better in DeskBondhu?</p>
+          <label for="message">Your comment</label>
+          <textarea id="message" name="message" rows="5" maxlength="3000" required aria-describedby="message-error"></textarea>
+          <p id="message-error" class="error" hidden>Please write your comment first.</p>
+          <div class="pair">
+            <div><label for="name">Name <span>(optional)</span></label><input id="name" name="name" autocomplete="name" maxlength="100"></div>
+            <div><label for="reply">Email <span>(optional)</span></label><input id="reply" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="reply-error"></div>
+          </div>
+          <p id="reply-error" class="error" hidden>Please check the email address, or leave it empty.</p>
+          <label class="trap" aria-hidden="true">Leave this empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+          <button id="send" class="button" type="submit" disabled>Opening soon</button>
+          <p id="form-status" class="status" role="status">This box is not open yet. Please send an email instead.</p>
+          <p class="small">Your comment is sent to my email through a service called Web3Forms. Add your email only if you want a reply.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="#home"><svg aria-hidden="true"><use href="#logo"/></svg><span>DeskBondhu</span></a>
+      <nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#download">Download</a><a href="#contact">Contact</a></nav>
+      <a data-email href="mailto:mmdminhaj74@gmail.com">mmdminhaj74@gmail.com</a>
+      <p>Dhaka, Bangladesh · © 2026 Md Minhajul Islam Munna</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
