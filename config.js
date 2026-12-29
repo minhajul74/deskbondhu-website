@@ -10,7 +10,7 @@ const DOWNLOAD_URL = "";
 const WEB3FORMS_KEY = "cf52242f-9f6c-4a2b-be90-4fc83461a101";
 
 // Your LinkedIn profile, for example "https://www.linkedin.com/in/your-name"
-const LINKEDIN_URL = "";
+const LINKEDIN_URL = "https://www.linkedin.com/in/md-minhajul-islam-66382a224/";
 
 // Your photo. Put a square picture in the images folder, then write for example "images/photo.jpg"
 const PROFILE_PHOTO = "";
