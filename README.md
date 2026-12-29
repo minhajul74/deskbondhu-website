@@ -22,6 +22,8 @@ Double-click `index.html`. It opens in your browser.
 
 While a setting is empty, the site says "coming soon" in that place.
 
+After you change `config.js`, `style.css` or `script.js`, raise the number in all three `?v=` links in `index.html`, for example from `?v=2` to `?v=3`. Browsers keep old copies of these files, and a new number makes them load the new ones. A change can still take about 10 minutes to show.
+
 ## Turn on the suggestion box
 
 1. Open [web3forms.com](https://web3forms.com) and create an access key with the email address that should get the comments.
