@@ -19,6 +19,8 @@ Double-click `index.html`. It opens in your browser.
 | App pictures | Replace the files in `images`, keeping the same names |
 | Browser tab icon | `favicon.ico` |
 | Picture shown when the link is shared | `images/preview.png` |
+| Page address and date for search engines | `sitemap.xml` |
+| App facts for search engines | The `application/ld+json` part of `index.html` |
 
 While a setting is empty, the site says "coming soon" in that place.
 
