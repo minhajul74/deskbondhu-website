@@ -112,7 +112,7 @@ dd { margin-top: 6px; color: var(--muted); font-size: 16px; }
 .photo { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: var(--pale); box-shadow: 0 0 0 8px var(--card), 0 0 0 11px var(--blue); }
 .photo svg { width: 100%; height: 100%; fill: #9DBEF5; }
 .photo span { position: absolute; inset: auto 0 34px; text-align: center; font-size: 14px; font-weight: 650; }
-.photo img { width: 100%; height: 100%; object-fit: cover; filter: brightness(1.03) contrast(1.05); transform: scaleX(-1); }
+.photo img { width: 100%; height: 100%; object-fit: cover; filter: brightness(1.03) contrast(1.05); }
 .creator-text h2 { font-size: clamp(28px, 3vw, 38px); }
 .role { margin: 8px 0 16px; color: var(--blue); font-weight: 600; }
 .social { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
