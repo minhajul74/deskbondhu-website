@@ -1,9 +1,8 @@
 // Settings for the website. Change only the text between the quotes.
 
-// The download link. While it is empty, the site says "Download coming soon".
-// Once the GitHub repository is public, use:
-// https://github.com/minhajul74/DeskBondhu/releases/latest/download/DeskBondhu-Setup.exe
-const DOWNLOAD_URL = "";
+// The download link. It always gives the newest release.
+// If it is empty, the site says "Download coming soon".
+const DOWNLOAD_URL = "https://github.com/minhajul74/DeskBondhu/releases/latest/download/DeskBondhu-Setup.exe";
 
 // The key for the "Suggest an improvement" box, from https://web3forms.com
 // If it is empty, the box is closed and visitors are pointed to email.
