@@ -144,7 +144,7 @@ document.querySelectorAll("main section").forEach((section) => sections.observe(
 
 // Blocks come in each time they scroll into view, from below or from above.
 // They are hidden again only when they are completely off the screen.
-const blocks = document.querySelectorAll(".hero-text, .desk, .intro > *, .cards > li, .steps > li, .details > img, .details dl > div, .creator, .download-grid > div, .install > li, .contact-grid > div, form");
+const blocks = document.querySelectorAll(".hero-text, .shots, .desk, .intro > *, .cards > li, .steps > li, .details > img, .details dl > div, .creator, .download-grid > div, .install > li, .contact-grid > div, form");
 
 // The margins are larger than the distance the blocks move, so a moving block cannot leave the screen again.
 const enter = new IntersectionObserver((entries) => {
