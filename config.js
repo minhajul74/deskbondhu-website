@@ -13,4 +13,4 @@ const WEB3FORMS_KEY = "cf52242f-9f6c-4a2b-be90-4fc83461a101";
 const LINKEDIN_URL = "https://www.linkedin.com/in/md-minhajul-islam-66382a224/";
 
 // Your photo. Put a square picture in the images folder, then write for example "images/photo.jpg"
-const PROFILE_PHOTO = "";
+const PROFILE_PHOTO = "images/photo.jpg";

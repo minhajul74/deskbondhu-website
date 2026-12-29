@@ -108,11 +108,11 @@ dt { font-size: 19px; font-weight: 700; line-height: 1.3; }
 dd { margin-top: 6px; color: var(--muted); font-size: 16px; }
 .tab { width: 150px; margin-top: 12px; border-radius: 0 0 6px 6px; }
 
-.creator { display: grid; grid-template-columns: 240px 1fr; gap: 56px; align-items: center; margin-top: 96px; padding: clamp(28px, 4vw, 56px); border-radius: 28px; background: var(--card); border: 1px solid var(--pale); }
+.creator { display: grid; grid-template-columns: 200px 1fr; gap: 56px; align-items: center; margin-top: 96px; padding: clamp(28px, 4vw, 56px); border-radius: 28px; background: var(--card); border: 1px solid var(--pale); }
 .photo { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: var(--pale); box-shadow: 0 0 0 8px var(--card), 0 0 0 11px var(--blue); }
 .photo svg { width: 100%; height: 100%; fill: #9DBEF5; }
 .photo span { position: absolute; inset: auto 0 34px; text-align: center; font-size: 14px; font-weight: 650; }
-.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo img { width: 100%; height: 100%; object-fit: cover; filter: brightness(1.03) contrast(1.05); }
 .creator-text h2 { font-size: clamp(28px, 3vw, 38px); }
 .role { margin: 8px 0 16px; color: var(--blue); font-weight: 600; }
 .social { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
